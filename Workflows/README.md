@@ -11,13 +11,13 @@ In practice, both approaches yield equivalent results. The difference lies only 
   - **Si**
   - **TiO2**
   - **TiOx**
+  - **H2O**
   - **GST**
   - **IST**
   
 - **Customized jobs approach**:  
   Used for the following materials:
   - **SiO2**
-  - **H2O**
 
 ## High-Throughput Management Methods
 `autoplex` supports two methods for high-throughput computation and job management:
