@@ -1,0 +1,172 @@
+# General Parameters
+tag: 'H2O'
+train_from_scratch: true
+resume_from_previous_state:
+  test_error: 
+  pre_database_dir: 
+  mlip_path: 
+  isolated_atom_energies: 
+
+# Buildcell Parameters
+generated_struct_numbers:
+  - 5000
+  - 5000
+buildcell_options:
+  - NFORM: '4-10'
+    MINSEP: '1.0 H-O=1.2-1.4 O-O=2.0-2.2 H-H=1.7-1.9'
+    TARGVOL: '28-32'
+    SLACK: 0.25
+    OVERLAP: 0.1
+    SYSTEM: '{Cubi,Orth}'
+  - NFORM: '4-10'
+    SYMMOPS: '2-12'
+    SGRANK: 20
+    MINSEP: '1.0 H-O=1.2-1.4 O-O=2.0-2.2 H-H=1.7-1.9'
+    TARGVOL: '24-30'
+    SLACK: 0.25
+    OVERLAP: 0.1
+    SYSTEM: '{Rhom,Tric,Mono,Cubi,Hexa,Orth,Tetra}'
+fragment_file: /u/vld/iclb0745/autoplex_potential_collection/H2O-revpbe-de-zero/h2o.xyz
+fragment_numbers: null
+num_processes_buildcell: 128
+
+# Sampling Parameters
+num_of_initial_selected_structs:
+  - 50
+  - 50
+num_of_rss_selected_structs: 100
+initial_selection_enabled: true
+rss_selection_method: 'bcur2i'
+bcur_params:
+  soap_paras:
+    l_max: 12
+    n_max: 12
+    atom_sigma: 0.0875
+    cutoff: 10.5
+    cutoff_transition_width: 1.0
+    zeta: 4.0
+    average: true
+    species: true
+  frac_of_bcur: 0.8
+  bolt_max_num: 3000
+random_seed: null
+
+# DFT Labelling Parameters
+include_isolated_atom: true
+isolatedatom_box:
+  - 20.0
+  - 20.0
+  - 20.0
+e0_spin: false
+include_dimer: false
+dimer_box:
+  - 20.0
+  - 20.0
+  - 20.0
+dimer_range:
+  - 0.7
+  - 3.0
+dimer_num: 24
+custom_incar:
+  KPAR: 2
+  NCORE: 16
+  LSCALAPACK: null
+  LPLANE: null
+  ISMEAR: 0
+  SIGMA: 0.01
+  PREC: "Accurate"
+  ADDGRID: ".TRUE."
+  EDIFF: 1E-7
+  EDIFFG: -1E-03
+  NELM: 100
+  LWAVE: ".FALSE."
+  LCHARG: ".FALSE."
+  ALGO: "Normal"
+  AMIX: null
+  LREAL: "Auto"
+  ENCUT: 1000.0
+  KSPACING: 0.25
+  GGA: "RE"
+  AMIX_MAG: null
+  BMIX: null
+  BMIX_MAG: null
+  ISTART: null
+  LMIXTAU: null
+  NBANDS: null
+  NELMDL: null
+  LASPH: null
+  IVDW: 11
+custom_potcar:
+vasp_ref_file: 'vasp_ref.extxyz'
+
+# Data Preprocessing Parameters
+config_types:
+  - 'initial'
+  - 'traj_early'
+  - 'traj'
+rss_group:
+  - 'traj'
+test_ratio: 0.0
+regularization: true
+retain_existing_sigma: true
+scheme: 'linear-hull'
+reg_minmax:
+  - [0.1, 1]
+  - [0.001, 0.1]
+  - [0.0316, 0.316]
+  - [0.0632, 0.632]
+distillation: true
+force_max: 100
+force_label: REF_forces
+pre_database_dir: null
+
+# MLIP Parameters
+mlip_type: 'GAP'
+ref_energy_name: 'REF_energy'
+ref_force_name: 'REF_forces'
+ref_virial_name: 'REF_virial'
+auto_delta: false
+num_processes_fit: 32
+device_for_fitting: 'cpu'
+twob:
+  cutoff: 5.0
+  n_sparse: 15
+  delta: 2.0
+  theta_uniform: 2.5
+soap:
+  l_max: 10
+  n_max: 10
+  atom_sigma: 0.5
+  n_sparse: 3000
+  cutoff: 5.0
+  zeta: 2
+  cutoff_transition_width: 1.0
+  delta: 0.2
+  radial_scaling: -0.5
+  central_weight: 1.0
+general:
+  three_body: false
+
+# RSS Exploration Parameters
+scalar_pressure_method: 'exp'
+scalar_exp_pressure: 10
+scalar_pressure_exponential_width: 0.2
+scalar_pressure_low: 0
+scalar_pressure_high: 25
+max_steps: 200
+force_tol: 0.1
+stress_tol: 0.1
+stop_criterion: 0.001
+max_iteration_number: 15
+num_groups: 6
+initial_kt: 0.3
+current_iter_index: 1
+hookean_repul: true
+hookean_paras:
+  '(1, 1)': [1000, 0.8]
+  '(8, 1)': [1000, 0.6]
+  '(8, 8)': [1000, 1.8]
+keep_symmetry: false
+write_traj: true
+num_processes_rss: 128
+device_for_rss: 'cpu'
