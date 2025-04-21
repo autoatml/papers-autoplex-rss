@@ -19,6 +19,13 @@ This work showcases the use of [`autoplex`](https://github.com/autoatml/autoplex
 2. `Figures/`: Raw data and Jupyter notebooks used to generate the figures presented in the paper.
 3. `Tables/`: Raw data used to reproduce the tables reported in the paper.
 
+## Installation
+
+To install the required packages to run the full workflow from scratch and reproduce all figures, first create a clean Python environment (e.g., using `conda` or `venv`), then run:
+
+```bash
+pip install -r requirements.txt
+
 ## Key references
 
 The following tools were used for performing some data analysis in this study:
