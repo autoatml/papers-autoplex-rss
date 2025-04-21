@@ -1,1 +1,33 @@
 # papers-autoplex-rss
+
+This repository contains workflow configurations, raw data, and plotting scripts to accompany the article:
+
+<div align="center">
+
+> **[An automated framework for exploring and learning potential-energy surfaces](https://arxiv.org/abs/2412.16736)**
+> _Yuanbin Liu, Joe D. Morrow, Christina Ertural, Natascia L. Fragapane,  
+> John L. A. Gardner, Aakash A. Naik, Yuxing Zhou, Janine George, Volker L. Deringer_
+
+
+</div>
+
+This work showcases the use of [`autoplex`](https://github.com/autoatml/autoplex), a software framework for the automated generation of high-quality machine-learned interatomic potentials across a variety of material systems, including Si, Ti–O, silica, water/ice, Ge-Sb-Te, and In-Sb-Te.
+
+---
+
+## 📁 Contents
+
+1. `Workflows/`: YAML configuration files and Python scripts for running the automated potential-generation workflows.
+2. `Figures/`: Raw data and Jupyter notebooks used to generate the figures presented in the paper.
+3. `Tables/`: Raw data used to reproduce the tables reported in the paper.
+
+# Some useful tools
+
+The following tools were used for performing some data analysis in this study:
+
+1. **[graph-pes](https://github.com/jla-gardner/graph-pes) (v0.0.10)**: a user-friendly interface for training and fitting graph-based machine-learned interatomic potentials.
+
+2. **[RingsStatisticsMatter.jl](https://github.com/MorrowChem/RingsStatisticsMatter.jl)**: a Julia package for shortest-path ring statistics analysis.
+
+3. **[OVITO Python API](https://www.ovito.org/manual/python/)**: a powerful library that provides access to OVITO's post-processing and visualization capabilities.
+   Reference: A. Stukowski, [*Visualization and analysis of atomistic simulation data with OVITO – the Open Visualization Tool*](https://iopscience.iop.org/article/10.1088/0965-0393/18/1/015012), *Modelling Simul. Mater. Sci. Eng.* **18**, 015012 (2010).
