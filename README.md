@@ -5,17 +5,15 @@ This repository contains workflow configurations, raw data, and plotting scripts
 <div align="center">
 
 > **[An automated framework for exploring and learning potential-energy surfaces](https://arxiv.org/abs/2412.16736)**
-> _Yuanbin Liu, Joe D. Morrow, Christina Ertural, Natascia L. Fragapane,  
+> _Yuanbin Liu, Joe D. Morrow, Christina Ertural, Natascia L. Fragapane,<br>
 > John L. A. Gardner, Aakash A. Naik, Yuxing Zhou, Janine George, Volker L. Deringer_
-
 
 </div>
 
 This work showcases the use of [`autoplex`](https://github.com/autoatml/autoplex), a software framework for the automated generation of high-quality machine-learned interatomic potentials across a variety of material systems, including Si, Ti–O, silica, water/ice, Ge-Sb-Te, and In-Sb-Te.
 
----
 
-## 📁 Contents
+## Contents
 
 1. `Workflows/`: YAML configuration files and Python scripts for running the automated potential-generation workflows.
 2. `Figures/`: Raw data and Jupyter notebooks used to generate the figures presented in the paper.
