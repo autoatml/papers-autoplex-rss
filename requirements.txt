@@ -1,0 +1,8 @@
+matplotlib
+numpy
+ase
+autoplex
+pandas
+ovito
+scipy
+notebook
