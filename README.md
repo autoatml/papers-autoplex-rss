@@ -19,7 +19,7 @@ This work showcases the use of **[autoplex](https://github.com/autoatml/autoplex
 2. `Figures/`: Raw data and Jupyter notebooks used to generate the figures presented in the paper.
 3. `Tables/`: Raw data used to reproduce the tables reported in the paper.
 
-Note: All force-field parameter files and reference data are available at [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15258384.svg)](https://doi.org/10.5281/zenodo.15258384)
+**[Note]**: the force-field parameter files and reference data are available on [Zenodo](https://doi.org/10.5281/zenodo.15258384).
 
 ## Installation
 
