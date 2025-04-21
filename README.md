@@ -1,4 +1,4 @@
-# papers-autoplex-rss
+# papers-autoplex-rss &nbsp;&nbsp;&nbsp;&nbsp; [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15258384.svg)](https://doi.org/10.5281/zenodo.15258384)
 
 This repository contains workflow configurations, raw data, and plotting scripts to accompany the article:
 
