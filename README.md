@@ -25,6 +25,7 @@ To install the required packages to run the full workflow from scratch and repro
 
 ```bash
 pip install -r requirements.txt
+```
 
 ## Key references
 
