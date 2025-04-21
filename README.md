@@ -19,7 +19,7 @@ This work showcases the use of [`autoplex`](https://github.com/autoatml/autoplex
 2. `Figures/`: Raw data and Jupyter notebooks used to generate the figures presented in the paper.
 3. `Tables/`: Raw data used to reproduce the tables reported in the paper.
 
-# Some useful tools
+## Some useful tools
 
 The following tools were used for performing some data analysis in this study:
 
@@ -27,5 +27,5 @@ The following tools were used for performing some data analysis in this study:
 
 2. **[RingsStatisticsMatter.jl](https://github.com/MorrowChem/RingsStatisticsMatter.jl)**: a Julia package for shortest-path ring statistics analysis.
 
-3. **[OVITO Python API](https://www.ovito.org/manual/python/)**: a powerful library that provides access to OVITO's post-processing and visualization capabilities.
+3. **[OVITO Python API](https://www.ovito.org/manual/python/)**: a powerful library that provides access to OVITO's post-processing and visualization capabilities.<br>
    Reference: A. Stukowski, [*Visualization and analysis of atomistic simulation data with OVITO – the Open Visualization Tool*](https://iopscience.iop.org/article/10.1088/0965-0393/18/1/015012), *Modelling Simul. Mater. Sci. Eng.* **18**, 015012 (2010).
