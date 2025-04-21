@@ -5,8 +5,8 @@ This repository contains workflow configurations, raw data, and plotting scripts
 <div align="center">
 
 > **[An automated framework for exploring and learning potential-energy surfaces](https://arxiv.org/abs/2412.16736)** <br>
-> _Yuanbin Liu, Joe D. Morrow, Christina Ertural, Natascia L. Fragapane,<br>
-> John L. A. Gardner, Aakash A. Naik, Yuxing Zhou, Janine George, Volker L. Deringer_
+> _Yuanbin Liu, Joe D. Morrow, Christina Ertural, Natascia L. Fragapane, John L. A. Gardner, <br>
+> Aakash A. Naik, Yuxing Zhou, Janine George, Volker L. Deringer_
 
 </div>
 
