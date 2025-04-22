@@ -1,7 +1,7 @@
 matplotlib
 numpy
 ase
-autoplex
+autoplex==0.0.7
 pandas
 ovito
 scipy
