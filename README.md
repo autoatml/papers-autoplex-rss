@@ -10,7 +10,7 @@ This repository contains workflow configurations, raw data, and plotting scripts
 
 </div>
 
-This work showcases the use of **[autoplex](https://github.com/autoatml/autoplex)**, a software framework for the automated generation of high-quality machine-learned interatomic potentials across a variety of material systems, including Si, Ti–O, silica, water/ice, Ge-Sb-Te, and In-Sb-Te.
+This work showcases the use of **[autoplex](https://github.com/autoatml/autoplex)** (v0.0.7), a software framework for the automated generation of high-quality machine-learned interatomic potentials across a variety of material systems, including Si, Ti–O, silica, water/ice, Ge-Sb-Te, and In-Sb-Te.
 
 
 ## Contents
