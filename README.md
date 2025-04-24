@@ -38,3 +38,7 @@ The following tools were used for performing some data analysis in this study:
 2. **[RingsStatisticsMatter.jl](https://github.com/MorrowChem/RingsStatisticsMatter.jl)**: a Julia package for shortest-path ring statistics analysis.
 
 3. **[OVITO Python API](https://www.ovito.org/manual/python/)** ([DOI](https://doi.org/10.1088/0965-0393/18/1/015012)): a library that provides access to OVITO's post-processing and visualization capabilities.
+
+## License
+
+The contents of the `workflows` folder are licensed under the MIT License ([see LICENSE_CODE](./LICENSE_CODE)), while the rest of the project is released under the CC BY license ([see LICENSE_DATA](./LICENSE_DATA)).
