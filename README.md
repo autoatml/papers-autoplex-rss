@@ -33,7 +33,7 @@ pip install -r requirements.txt
 
 The following tools were used for performing some data analysis in this study:
 
-1. **[graph-pes](https://github.com/jla-gardner/graph-pes) (v0.0.10)**: a user-friendly interface for training graph-based machine-learned interatomic potentials.
+1. **[graph-pes](https://github.com/jla-gardner/graph-pes) (v0.0.25)**: a user-friendly interface for training graph-based machine-learned interatomic potentials.
 
 2. **[RingsStatisticsMatter.jl](https://github.com/MorrowChem/RingsStatisticsMatter.jl)**: a Julia package for shortest-path ring statistics analysis.
 
