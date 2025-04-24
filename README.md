@@ -41,4 +41,4 @@ The following tools were used for performing some data analysis in this study:
 
 ## License
 
-The contents of the `workflows` folder are licensed under the MIT License ([see LICENSE_CODE](./LICENSE_CODE)), while the rest of the project is released under the CC BY license ([see LICENSE_DATA](./LICENSE_DATA)).
+The contents of the `workflows` folder are licensed under the MIT License ([LICENSE_CODE](./LICENSE_CODE)), while the rest of the project is released under the CC BY license ([LICENSE_DATA](./LICENSE_DATA)).
