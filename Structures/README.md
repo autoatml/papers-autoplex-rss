@@ -9,4 +9,7 @@ Molecular dynamics trajectories used for structural analysis:
 - `md_ist_300K.zip`
 
 ## 2. `DFT/`
-Relaxed structures obtained from density functional theory (DFT) optimizations.
+Relaxed structures obtained from density functional theory (DFT) optimizations, including:
+-  **Si/**
+-  **silica/**  
+-  **Ti–O/**  
