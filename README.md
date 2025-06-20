@@ -18,6 +18,7 @@ This work showcases the use of **[autoplex](https://github.com/autoatml/autoplex
 1. `Workflows/`: YAML configuration files and Python scripts for running the automated potential-generation workflows.
 2. `Figures/`: Raw data and Jupyter notebooks used to generate the figures presented in the paper.
 3. `Tables/`: Raw data used to reproduce the tables reported in the paper.
+4. `Structures/`: MD trajectories and DFT-optimized structures.
 
 **Note**: the force-field parameter files and reference data are available on [Zenodo](https://doi.org/10.5281/zenodo.15258384).
 
