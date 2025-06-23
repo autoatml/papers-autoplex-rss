@@ -20,7 +20,7 @@ This work showcases the use of **[autoplex](https://github.com/autoatml/autoplex
 3. `Tables/`: Raw data used to reproduce the tables reported in the paper.
 4. `Structures/`: MD trajectories and DFT-optimized structures.
 
-**Note**: the force-field parameter files and reference data are available on [Zenodo](https://doi.org/10.5281/zenodo.15258384).
+**Note**: the force-field parameter files and reference data are available in [Zenodo](https://doi.org/10.5281/zenodo.15258384).
 
 ## Installation
 
