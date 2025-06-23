@@ -26,7 +26,7 @@ buildcell_options:
     SLACK: 0.25
     OVERLAP: 0.1
     SYSTEM: '{Rhom,Tric,Mono,Cubi,Hexa,Orth,Tetra}'
-fragment_file: /u/vld/iclb0745/autoplex_potential_collection/H2O-revpbe-de-zero/h2o.xyz
+fragment_file: /path/to/h2o.xyz
 fragment_numbers: null
 num_processes_buildcell: 128
 
